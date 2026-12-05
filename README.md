@@ -32,17 +32,3 @@ my skills
 # 
 
 smth softworks founder & owner
-
-
-
-<div id="badges", align="center">
-  <a href="https://t.me/SegmaNews">
-    <img src="https://img.shields.io/badge/Telegram-white?style=for-the-badge&logo=telegram&logoColor=black" alt="telegram"/>
-  </a>
-  <a href="https://www.youtube.com/channel/UC4FK870rg0T83196bZLlJoA">
-    <img src="https://img.shields.io/badge/YouTube-black?style=for-the-badge&logo=youtube&logoColor=white" alt="youtube"/>
-  </a>
-  <a href="https://steamcommunity.com/id/andreykoybeyko/">
-    <img src="https://img.shields.io/badge/Steam-white?style=for-the-badge&logo=steam&logoColor=black" alt="steam"/>
-  </a>
-</div>
